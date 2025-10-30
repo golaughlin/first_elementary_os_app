@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+
+Name=My First elementary OS app.
+Comment=A simple GUI application that says "Hello Again Wisconsin".
+Categories=Development;GTK;
+
+Icon=myfirstelementaryosapp.
+Exec=Application
+Terminal=false

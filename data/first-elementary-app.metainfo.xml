@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.golaughlin.first_elementary_os_app</id>
+  
+  <name>My First elementary OS app.</name>
+  <summary>A simple GUI application that says &quot;Hello Again Wisconsin&quot;.</summary>
+  
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  
+  <description>
+    <p>
+      A simple GUI application that says &quot;Hello Again Wisconsin&quot;. From the elementary OS Developer Documentation tutorial on building applications for elementary OS.
+    </p>
+  </description>
+  
+  <launchable type="desktop-id">io.github.golaughlin.first_elementary_os_app.desktop</launchable>
+</component>
